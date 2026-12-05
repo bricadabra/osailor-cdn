@@ -1,0 +1,151 @@
+{
+ "version": 1,
+ "races": [
+  {
+   "id": "la-trinite-gijon",
+   "name": {
+    "fr": "La Trinité → Gijón",
+    "en": "La Trinité → Gijón"
+   },
+   "start": {
+    "lon": -3.05,
+    "lat": 47.4,
+    "name": "La Trinité-sur-Mer",
+    "hdg": 220
+   },
+   "finish": {
+    "lon": -5.68,
+    "lat": 43.62,
+    "name": "Gijón",
+    "radius_nm": 3
+   },
+   "boat": "monohull40",
+   "milestones": {
+    "reference_h": {
+     "monohull40": 26.3,
+     "monohull60": 20.6,
+     "tri32m": 15.9,
+     "tri50": 18.3
+    },
+    "levels": [
+     {
+      "id": "finish"
+     },
+     {
+      "id": "sailor",
+      "factor": 1.2
+     },
+     {
+      "id": "top",
+      "factor": 1.08
+     }
+    ]
+   },
+   "from": "2019-09-21T06:00:00Z",
+   "days": 5,
+   "file": "races/la-trinite-gijon/race.json"
+  },
+  {
+   "id": "le-havre-salvador",
+   "name": {
+    "fr": "Le Havre → Salvador de Bahia",
+    "en": "Le Havre → Salvador de Bahia"
+   },
+   "start": {
+    "lon": -0.1,
+    "lat": 49.58,
+    "name": "Le Havre",
+    "hdg": 300
+   },
+   "finish": {
+    "lon": -38.35,
+    "lat": -13.05,
+    "name": "Salvador de Bahia",
+    "radius_nm": 5
+   },
+   "boat": "monohull40",
+   "milestones": {
+    "reference_h": {
+     "monohull40": 417.5,
+     "monohull60": 328.5,
+     "tri32m": 241.2,
+     "tri50": 270.5
+    },
+    "levels": [
+     {
+      "id": "finish"
+     },
+     {
+      "id": "sailor",
+      "factor": 1.2
+     },
+     {
+      "id": "top",
+      "factor": 1.08
+     }
+    ]
+   },
+   "unlock": {
+    "finishes": 2
+   },
+   "from": "2019-10-27T12:00:00Z",
+   "days": 26,
+   "file": "races/le-havre-salvador/race.json"
+  },
+  {
+   "id": "saint-malo-pointe-a-pitre",
+   "name": {
+    "fr": "Saint-Malo → Pointe-à-Pitre",
+    "en": "Saint-Malo → Pointe-à-Pitre"
+   },
+   "start": {
+    "lon": -2.1,
+    "lat": 48.75,
+    "name": "Saint-Malo",
+    "hdg": 320
+   },
+   "finish": {
+    "lon": -61.4,
+    "lat": 16.15,
+    "name": "Pointe-à-Pitre",
+    "radius_nm": 5
+   },
+   "boat": "monohull40",
+   "milestones": {
+    "reference_h": {
+     "monohull40": 338.1,
+     "monohull60": 259.2,
+     "tri32m": 147.1,
+     "tri50": 208.2
+    },
+    "levels": [
+     {
+      "id": "finish"
+     },
+     {
+      "id": "sailor",
+      "factor": 1.2
+     },
+     {
+      "id": "top",
+      "factor": 1.08
+     }
+    ]
+   },
+   "from": "2018-11-04T12:00:00Z",
+   "days": 21,
+   "file": "races/saint-malo-pointe-a-pitre/race.json"
+  }
+ ],
+ "boats": [
+  "monohull40",
+  "monohull60",
+  "tri32m",
+  "tri50"
+ ],
+ "sources": [
+  "Wind: ERA5 reanalysis (Copernicus Climate Change Service, ECMWF), via Open-Meteo (CC BY 4.0)",
+  "Waves: ERA5-Ocean reanalysis (Copernicus Climate Change Service, ECMWF), via Open-Meteo (CC BY 4.0)",
+  "Land: Natural Earth (public domain)"
+ ]
+}
